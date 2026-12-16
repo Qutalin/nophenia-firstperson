@@ -12,8 +12,11 @@ nophenia-firstperson
 
 nophenia-First species
 
-This mod lets you play Nophenia from the first species. To do this, simply press F10.
+DESCRIPTION
 
-To make it work, just drop the mod into the mods folder (SteamLibrary\steamapps\common\nophenia\mods)
+This mod lets you play nophenia in first-person view. Just press F10 to activate it. 
+You can do whatever you want with the mod: add things, modify it, etc., but please credit me.
 
-You can do whatever you want with the mod — you can add things to it, change it, etc., but please mention me.
+INSTALLATION
+
+To get it working, just drop the mod into the mods folder (SteamLibrary\steamapps\common\nophenia\mods)
